@@ -1,4 +1,4 @@
 package supermarket.products;
 
-public class DairyProduct {
+public class DairyProduct extends GroceryProduct {
 }
